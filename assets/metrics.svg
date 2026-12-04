@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="220" viewBox="0 0 1200 220" role="img" aria-label="Impact metrics: 5+ years experience, 40% faster page loads, 80%+ test coverage, led a team of 4">
+  <title>Impact metrics</title>
+  <defs>
+    <style>
+      .t { font-family: "Helvetica Neue", Helvetica, Arial, system-ui, sans-serif; }
+      @keyframes rise { from { opacity:0; transform: translateY(18px);} to { opacity:1; transform: translateY(0);} }
+      @keyframes draw { from { stroke-dashoffset: 377; } }
+      .c { animation: rise .9s cubic-bezier(.2,.8,.2,1) both; }
+      g:nth-child(2)>.c{ animation-delay:.15s } g:nth-child(3)>.c{ animation-delay:.3s } g:nth-child(4)>.c{ animation-delay:.45s }
+      .arc { stroke-dasharray: 377; animation: draw 1.8s cubic-bezier(.2,.8,.2,1) .5s both; transform: rotate(-90deg); transform-origin: center; transform-box: fill-box; }
+      @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+    </style>
+  </defs>
+  <rect width="1200" height="220" rx="24" fill="#0a0a0a"/>
+  <g>
+    <!-- card template: x offset, value, label, arc fraction -->
+    <g transform="translate(24 24)"><g class="c">
+      <rect width="276" height="172" rx="18" fill="#111310" stroke="#ffffff" stroke-opacity="0.08"/>
+      <circle cx="222" cy="86" r="60" fill="none" stroke="#ffffff" stroke-opacity="0.08" stroke-width="6"/>
+      <circle class="arc" cx="222" cy="86" r="60" fill="none" stroke="#c6ff3d" stroke-width="6" stroke-linecap="round" style="stroke-dashoffset:0"/>
+      <text class="t" x="28" y="86" font-size="52" font-weight="800" fill="#f5f5f2" letter-spacing="-2">5<tspan fill="#c6ff3d">+</tspan></text>
+      <text class="t" x="28" y="116" font-size="12" letter-spacing="2" fill="#8a8e84">YEARS OF</text>
+      <text class="t" x="28" y="134" font-size="12" letter-spacing="2" fill="#8a8e84">EXPERIENCE</text>
+    </g></g>
+    <g transform="translate(316 24)"><g class="c">
+      <rect width="276" height="172" rx="18" fill="#111310" stroke="#ffffff" stroke-opacity="0.08"/>
+      <circle cx="222" cy="86" r="60" fill="none" stroke="#ffffff" stroke-opacity="0.08" stroke-width="6"/>
+      <circle class="arc" cx="222" cy="86" r="60" fill="none" stroke="#c6ff3d" stroke-width="6" stroke-linecap="round" style="stroke-dashoffset:226"/>
+      <text class="t" x="28" y="86" font-size="52" font-weight="800" fill="#f5f5f2" letter-spacing="-2">40<tspan fill="#c6ff3d">%</tspan></text>
+      <text class="t" x="28" y="116" font-size="12" letter-spacing="2" fill="#8a8e84">FASTER INITIAL</text>
+      <text class="t" x="28" y="134" font-size="12" letter-spacing="2" fill="#8a8e84">PAGE LOADS</text>
+    </g></g>
+    <g transform="translate(608 24)"><g class="c">
+      <rect width="276" height="172" rx="18" fill="#111310" stroke="#ffffff" stroke-opacity="0.08"/>
+      <circle cx="222" cy="86" r="60" fill="none" stroke="#ffffff" stroke-opacity="0.08" stroke-width="6"/>
+      <circle class="arc" cx="222" cy="86" r="60" fill="none" stroke="#c6ff3d" stroke-width="6" stroke-linecap="round" style="stroke-dashoffset:75"/>
+      <text class="t" x="28" y="86" font-size="44" font-weight="800" fill="#f5f5f2" letter-spacing="-2">80<tspan fill="#c6ff3d">%+</tspan></text>
+      <text class="t" x="28" y="116" font-size="12" letter-spacing="2" fill="#8a8e84">AUTOMATED</text>
+      <text class="t" x="28" y="134" font-size="12" letter-spacing="2" fill="#8a8e84">TEST COVERAGE</text>
+    </g></g>
+    <g transform="translate(900 24)"><g class="c">
+      <rect width="276" height="172" rx="18" fill="#111310" stroke="#ffffff" stroke-opacity="0.08"/>
+      <g fill="#c6ff3d">
+        <circle cx="196" cy="70" r="9"/><circle cx="222" cy="62" r="9"/><circle cx="248" cy="70" r="9"/><circle cx="222" cy="96" r="12" stroke="#111310" stroke-width="3"/>
+      </g>
+      <text class="t" x="28" y="86" font-size="52" font-weight="800" fill="#f5f5f2" letter-spacing="-2">4<tspan fill="#c6ff3d">×</tspan></text>
+      <text class="t" x="28" y="116" font-size="12" letter-spacing="2" fill="#8a8e84">ENGINEERS LED</text>
+      <text class="t" x="28" y="134" font-size="12" letter-spacing="2" fill="#8a8e84">END TO END</text>
+    </g></g>
+  </g>
+</svg>

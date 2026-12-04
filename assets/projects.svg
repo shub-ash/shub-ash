@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400" role="img" aria-label="Selected work: Falcon.ai, Edenred, Reliance Jio Tesseract">
+  <title>Selected work</title>
+  <defs>
+    <style>
+      .t { font-family: "Helvetica Neue", Helvetica, Arial, system-ui, sans-serif; }
+      @keyframes rise { from { opacity:0; transform: translateY(22px);} to { opacity:1; transform: translateY(0);} }
+      @keyframes scan { 0% { transform: translateX(-380px);} 100% { transform: translateX(380px);} }
+      @keyframes bars { 0%,100% { transform: scaleY(.4);} 50% { transform: scaleY(1);} }
+      @keyframes ping { 0% { r:4; opacity:1;} 100% { r:26; opacity:0;} }
+      @keyframes flow { to { stroke-dashoffset: -40; } }
+      .card { animation: rise .9s cubic-bezier(.2,.8,.2,1) both; }
+      .card:nth-child(2){ animation-delay:.2s } .card:nth-child(3){ animation-delay:.4s }
+      .scan { animation: scan 4s ease-in-out infinite alternate; }
+      .bar { transform-box: fill-box; transform-origin: bottom; animation: bars 2.4s ease-in-out infinite; }
+      .ping { animation: ping 2.4s ease-out infinite; }
+      .flow { stroke-dasharray: 6 6; animation: flow 1.6s linear infinite; }
+      @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+    </style>
+    <clipPath id="c1"><rect x="24" y="24" width="368" height="352" rx="20"/></clipPath>
+    <clipPath id="c2"><rect x="416" y="24" width="368" height="352" rx="20"/></clipPath>
+    <clipPath id="c3"><rect x="808" y="24" width="368" height="352" rx="20"/></clipPath>
+  </defs>
+  <rect width="1200" height="400" rx="24" fill="#0a0a0a"/>
+  <g>
+    <!-- 01 Falcon.ai : flow pipeline -->
+    <g class="card">
+      <rect x="24" y="24" width="368" height="352" rx="20" fill="#111310" stroke="#ffffff" stroke-opacity="0.08"/>
+      <g clip-path="url(#c1)">
+        <rect class="scan" x="24" y="24" width="120" height="352" fill="#c6ff3d" opacity="0.05"/>
+        <!-- pipeline -->
+        <g transform="translate(52 230)">
+          <rect x="0" y="0" width="70" height="34" rx="8" fill="#0a0a0a" stroke="#c6ff3d"/><text class="t" x="35" y="21" font-size="10" fill="#c6ff3d" text-anchor="middle">REQS</text>
+          <path class="flow" d="M70 17H116" stroke="#c6ff3d" fill="none"/>
+          <rect x="116" y="0" width="80" height="34" rx="8" fill="#0a0a0a" stroke="#c6ff3d"/><text class="t" x="156" y="21" font-size="10" fill="#c6ff3d" text-anchor="middle">PROTOTYPE</text>
+          <path class="flow" d="M196 17H242" stroke="#c6ff3d" fill="none"/>
+          <rect x="242" y="0" width="70" height="34" rx="8" fill="#c6ff3d"/><text class="t" x="277" y="21" font-size="10" fill="#0a0a0a" font-weight="700" text-anchor="middle">INSIGHT</text>
+        </g>
+        <circle cx="360" cy="60" r="4" fill="#c6ff3d"/><circle class="ping" cx="360" cy="60" r="4" fill="none" stroke="#c6ff3d"/>
+      </g>
+      <text class="t" x="52" y="68" font-size="11" letter-spacing="3" fill="#c6ff3d" font-weight="600">01 · FALCON.AI</text>
+      <text class="t" x="52" y="108" font-size="26" font-weight="800" fill="#f5f5f2" letter-spacing="-1">AI-Native Product</text>
+      <text class="t" x="52" y="138" font-size="26" font-weight="800" fill="#f5f5f2" letter-spacing="-1">Intelligence Platform</text>
+      <text class="t" x="52" y="172" font-size="12" fill="#8a8e84">Design → research → validation,</text>
+      <text class="t" x="52" y="190" font-size="12" fill="#8a8e84">with auditable evidence trails.</text>
+      <text class="t" x="52" y="330" font-size="11" fill="#6f736a">Next.js · TypeScript · Node.js · Real-time analytics</text>
+      <text class="t" x="52" y="352" font-size="11" fill="#c6ff3d">Led full-stack architecture &amp; frontend direction</text>
+    </g>
+
+    <!-- 02 Edenred : speed bars -->
+    <g class="card">
+      <rect x="416" y="24" width="368" height="352" rx="20" fill="#111310" stroke="#ffffff" stroke-opacity="0.08"/>
+      <g clip-path="url(#c2)">
+        <g transform="translate(460 210)" fill="#c6ff3d">
+          <rect class="bar" x="0" y="0" width="22" height="60" rx="4" opacity=".35" style="animation-delay:0s"/>
+          <rect class="bar" x="34" y="0" width="22" height="60" rx="4" opacity=".5" style="animation-delay:.3s"/>
+          <rect class="bar" x="68" y="0" width="22" height="60" rx="4" opacity=".65" style="animation-delay:.6s"/>
+          <rect class="bar" x="102" y="0" width="22" height="60" rx="4" opacity=".8" style="animation-delay:.9s"/>
+          <rect class="bar" x="136" y="0" width="22" height="60" rx="4" style="animation-delay:1.2s"/>
+        </g>
+        <text class="t" x="640" y="262" font-size="40" font-weight="800" fill="#f5f5f2" letter-spacing="-2">2<tspan fill="#c6ff3d">×</tspan></text>
+        <text class="t" x="640" y="280" font-size="10" letter-spacing="2" fill="#8a8e84">LOAD SPEED</text>
+      </g>
+      <text class="t" x="444" y="68" font-size="11" letter-spacing="3" fill="#c6ff3d" font-weight="600">02 · EDENRED</text>
+      <text class="t" x="444" y="108" font-size="26" font-weight="800" fill="#f5f5f2" letter-spacing="-1">Enterprise Financial</text>
+      <text class="t" x="444" y="138" font-size="26" font-weight="800" fill="#f5f5f2" letter-spacing="-1">Services Platform</text>
+      <text class="t" x="444" y="172" font-size="12" fill="#8a8e84">Payroll, money transfers and leave</text>
+      <text class="t" x="444" y="190" font-size="12" fill="#8a8e84">management modules.</text>
+      <text class="t" x="444" y="330" font-size="11" fill="#6f736a">React · TypeScript · Redux · Node.js · PostgreSQL</text>
+      <text class="t" x="444" y="352" font-size="11" fill="#c6ff3d">Unified design system &amp; code-quality standards</text>
+    </g>
+
+    <!-- 03 Jio Tesseract : team + realtime -->
+    <g class="card">
+      <rect x="808" y="24" width="368" height="352" rx="20" fill="#111310" stroke="#ffffff" stroke-opacity="0.08"/>
+      <g clip-path="url(#c3)">
+        <g transform="translate(850 215)">
+          <circle cx="60" cy="40" r="22" fill="#c6ff3d"/>
+          <text class="t" x="60" y="45" font-size="12" font-weight="700" fill="#0a0a0a" text-anchor="middle">LEAD</text>
+          <g fill="#0a0a0a" stroke="#c6ff3d">
+            <circle cx="150" cy="0" r="12"/><circle cx="170" cy="40" r="12"/><circle cx="150" cy="80" r="12"/><circle cx="112" cy="90" r="12"/>
+          </g>
+          <g class="flow" stroke="#c6ff3d" stroke-opacity=".6" fill="none">
+            <path d="M80 32L138 6"/><path d="M82 40L158 40"/><path d="M80 48L138 74"/><path d="M76 57L103 82"/>
+          </g>
+          <circle cx="250" cy="40" r="4" fill="#c6ff3d"/><circle class="ping" cx="250" cy="40" r="4" fill="none" stroke="#c6ff3d"/>
+          <text class="t" x="262" y="44" font-size="10" letter-spacing="2" fill="#8a8e84">LIVE</text>
+        </g>
+      </g>
+      <text class="t" x="836" y="68" font-size="11" letter-spacing="3" fill="#c6ff3d" font-weight="600">03 · RELIANCE JIO TESSERACT</text>
+      <text class="t" x="836" y="108" font-size="26" font-weight="800" fill="#f5f5f2" letter-spacing="-1">Enterprise Learning &amp;</text>
+      <text class="t" x="836" y="138" font-size="26" font-weight="800" fill="#f5f5f2" letter-spacing="-1">Collaboration Platform</text>
+      <text class="t" x="836" y="172" font-size="12" fill="#8a8e84">L&amp;D, collaboration and job modules,</text>
+      <text class="t" x="836" y="190" font-size="12" fill="#8a8e84">plus a shared media library with GLB 3D.</text>
+      <text class="t" x="836" y="330" font-size="11" fill="#6f736a">React · Node.js · MongoDB · PostgreSQL · WebSockets</text>
+      <text class="t" x="836" y="352" font-size="11" fill="#c6ff3d">Led a team of 4 · real-time analytics dashboards</text>
+    </g>
+  </g>
+</svg>
