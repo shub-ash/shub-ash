@@ -1,26 +1,133 @@
-<h1 align="center">Hi 👋, I'm Shubash</h1>
-<h3 align="center">A passionate frontend developer from India</h3>
+<!-- ============ HEADER ============ -->
+<h1 align="center">Hey, I'm Shubash Ravichandran 👋</h1>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=shub-ash&label=Profile%20views&color=0e75b6&style=flat" alt="shub-ash" /> </p>
-
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=shub-ash" alt="shub-ash" /></a> </p>
-
-- I'm currently working on NextJs **Tesseract**
-
-- 💬 Ask me about **react, next, node**
-
-- 📫 How to reach me **shubashravi@gmail.com**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/https://www.linkedin.com/in/shubash-ravi-9b21a5208" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/shubash-ravi-9b21a5208" height="30" width="40" /></a>
+<p align="center">
+  <a href="https://github.com/shub-ash">
+    <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=24&duration=3200&pause=900&color=C6FF3D&center=true&vCenter=true&width=640&lines=Full+Stack+Software+Engineer;Engineering+Ideas.+Building+Experiences.;I+turn+complex+ideas+into+scalable+products.;React+%E2%80%A2+Next.js+%E2%80%A2+TypeScript+%E2%80%A2+Node.js" alt="Typing intro" />
+  </a>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://canvasjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/Hardik0307/Hardik0307/master/assets/canvasjs-charts.svg" alt="canvasjs" width="40" height="40"/> </a> <a href="https://www.chartjs.org" target="_blank" rel="noreferrer"> <img src="https://www.chartjs.org/media/logo-title.svg" alt="chartjs" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.cypress.io" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/simple-icons/simple-icons/6e46ec1fc23b60c8fd0d2f2ff46db82e16dbd75f/icons/cypress.svg" alt="cypress" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.invisionapp.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/invisionapp/invisionapp-icon.svg" alt="invision" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nextjs.org/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="nextjs" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://redux.js.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redux/redux-original.svg" alt="redux" width="40" height="40"/> </a> <a href="https://sass-lang.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sass/sass-original.svg" alt="sass" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> </p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Experience-5%2B%20years-c6ff3d?style=flat-square&labelColor=0d1117" alt="5+ years experience" />
+  <img src="https://img.shields.io/badge/Based%20in-Chennai%2C%20India-c6ff3d?style=flat-square&labelColor=0d1117" alt="Chennai, India" />
+  <img src="https://img.shields.io/badge/Open%20to-Collaborations-c6ff3d?style=flat-square&labelColor=0d1117" alt="Open to collaborations" />
+  <img src="https://komarev.com/ghpvc/?username=shub-ash&label=Profile%20views&color=c6ff3d&style=flat-square" alt="Profile views" />
+</p>
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=shub-ash&show_icons=true&locale=en&layout=compact" alt="shub-ash" /></p>
+<p align="center">
+  <a href="mailto:shubashravi@gmail.com"><img src="https://img.shields.io/badge/Email-shubashravi%40gmail.com-0d1117?style=for-the-badge&logo=gmail&logoColor=c6ff3d" alt="Email" /></a>
+  <a href="https://linkedin.com/in/shubashravi"><img src="https://img.shields.io/badge/LinkedIn-Connect-0d1117?style=for-the-badge&logo=linkedin&logoColor=c6ff3d" alt="LinkedIn" /></a>
+</p>
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=shub-ash&show_icons=true&locale=en" alt="shub-ash" /></p>
+---
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=shub-ash&" alt="shub-ash" /></p>
+### ⚡ About me
+
+```ts
+const shubash = {
+  role: "Full Stack Software Engineer",
+  company: "Flyers Soft · May 2021 – Present",
+  location: "Chennai, India",
+  domains: ["Financial services", "Telecom", "AI-driven product intelligence"],
+  focus: ["Scalable architecture", "API design", "Performance", "Technical leadership"],
+  askMeAbout: ["React", "Next.js", "Node.js", "Design systems", "AI-assisted engineering"],
+};
+```
+
+- 🚀 Building production-grade web apps end to end — UI, APIs, databases, CI/CD
+- 📉 Cut initial page load times by **40%** through code splitting and API optimisation
+- 🧪 Maintain **80%+** automated test coverage on the products I own
+- 👥 Led a team of **4 engineers** — sprint planning, code reviews and delivery
+- 🤖 Shipping faster with AI workflows: Claude, Codex and Model Context Protocol
+
+---
+
+### 🛠️ Tech stack
+
+<p align="center">
+  <b>Frontend</b><br/>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,ts,svelte,tailwind,redux&theme=dark" alt="Frontend stack" />
+</p>
+<p align="center">
+  <b>Backend & Data</b><br/>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,graphql,postgres,mongodb,redis&theme=dark" alt="Backend stack" />
+</p>
+<p align="center">
+  <b>Cloud, DevOps & Testing</b><br/>
+  <img src="https://skillicons.dev/icons?i=aws,docker,githubactions,jenkins,vite,jest&theme=dark" alt="DevOps stack" />
+</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Qwik-0d1117?style=flat-square&logo=qwik&logoColor=c6ff3d" alt="Qwik" />
+  <img src="https://img.shields.io/badge/Cypress-0d1117?style=flat-square&logo=cypress&logoColor=c6ff3d" alt="Cypress" />
+  <img src="https://img.shields.io/badge/React%20Testing%20Library-0d1117?style=flat-square&logo=testinglibrary&logoColor=c6ff3d" alt="React Testing Library" />
+  <img src="https://img.shields.io/badge/WebSockets-0d1117?style=flat-square&logo=socketdotio&logoColor=c6ff3d" alt="WebSockets" />
+  <img src="https://img.shields.io/badge/Claude-0d1117?style=flat-square&logo=anthropic&logoColor=c6ff3d" alt="Claude" />
+  <img src="https://img.shields.io/badge/MCP-0d1117?style=flat-square&logo=modelcontextprotocol&logoColor=c6ff3d" alt="Model Context Protocol" />
+</p>
+
+---
+
+### 🧩 Selected work
+
+<details>
+<summary><b>01 · Falcon.ai</b> — AI-native product intelligence platform</summary>
+<br/>
+
+`Next.js` `TypeScript` `Node.js` `REST APIs` `Event tracking` `Real-time analytics`
+
+An AI-native platform covering the product cycle from design to research to validation.
+
+- Led full-stack architecture and frontend technical direction
+- Engineered a pipeline converting product requirements into interactive prototypes
+- Implemented real-time user behaviour capture and event tracking
+- Built decision-intelligence interfaces with actionable recommendations and auditable evidence trails
+</details>
+
+<details>
+<summary><b>02 · Edenred</b> — Enterprise financial services platform</summary>
+<br/>
+
+`React` `TypeScript` `Redux` `Node.js` `Express` `PostgreSQL`
+
+- Developed payroll management, money transfer and leave management modules
+- Doubled initial page load speed through code splitting and API optimisation
+- Rolled out a unified design system and shared code-quality standards
+</details>
+
+<details>
+<summary><b>03 · Reliance Jio Tesseract</b> — Enterprise learning & collaboration platform</summary>
+<br/>
+
+`React` `Node.js` `Express` `MongoDB` `PostgreSQL` `WebSockets`
+
+- Led a team of four engineers: sprint planning, task allocation, code reviews and delivery
+- Built Learning & Development, Communication & Collaboration and Job Management modules
+- Architected a shared media library for images, audio, video and GLB 3D models
+- Developed real-time analytics dashboards using WebSockets
+</details>
+
+---
+
+### 📊 GitHub activity
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=shub-ash&theme=dark&background=0d1117&ring=c6ff3d&fire=c6ff3d&currStreakLabel=c6ff3d&hide_border=true" alt="GitHub streak" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=shub-ash&bg_color=0d1117&color=c9d1d9&line=c6ff3d&point=ffffff&area=true&area_color=c6ff3d&hide_border=true" alt="Contribution graph" width="100%" />
+</p>
+
+<!-- Snake animation: generated daily by .github/workflows/snake.yml -->
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shub-ash/shub-ash/output/github-snake-dark.svg" />
+    <img src="https://raw.githubusercontent.com/shub-ash/shub-ash/output/github-snake.svg" alt="Contribution snake animation" />
+  </picture>
+</p>
+
+---
+
+<p align="center">
+  <i>Engineering Ideas. Building Experiences. Creating Impact.</i>
+</p>
